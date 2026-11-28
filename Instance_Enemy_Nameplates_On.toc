@@ -1,8 +1,8 @@
-## Interface: 120100, 120007
+## Interface: 16001, 120105, 120107
 ## Title: Instance Enemy Nameplates On
 ## Notes: Turns on all enemy nameplates in instances, and back to combat-only outside.
 ## Author: Periago - Dalaran
-## Version: 1.0.10
+## Version: 1.0.11
 ## IconTexture: Interface\Icons\inv_relics_runestone
 ## Category: Dungeons & Raids
 ## X-Curse-Project-ID: 1358819
